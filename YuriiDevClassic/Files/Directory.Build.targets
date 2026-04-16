@@ -1,0 +1,19 @@
+<Project>
+	<ItemGroup Condition="'$(PkgPath)' != ''">
+		<Compile Remove="$(PkgPath)/YuriiDevClassic/Assemblies/**" />
+		<Compile Remove="$(PkgPath)/YuriiDevClassic/Data/**" />
+		<Compile Remove="$(PkgPath)/YuriiDevClassic/SqlScripts/**" />
+		<Compile Remove="$(PkgPath)/YuriiDevClassic/Schemas\**" />
+		<Compile Remove="$(PkgPath)/YuriiDevClassic/Resources/**" />
+		<EmbeddedResource Remove="$(PkgPath)/YuriiDevClassic/Assemblies/**" />
+		<EmbeddedResource Remove="$(PkgPath)/YuriiDevClassic/Data/**" />
+		<EmbeddedResource Remove="$(PkgPath)/YuriiDevClassic/SqlScripts/**" />
+		<EmbeddedResource Remove="$(PkgPath)/YuriiDevClassic/Schemas/**" />
+		<EmbeddedResource Remove="$(PkgPath)/YuriiDevClassic/Resources/**" />
+		<None Remove="$(PkgPath)/YuriiDevClassic/Assemblies/**" />
+		<None Remove="$(PkgPath)/YuriiDevClassic/Data/**" />
+		<None Remove="$(PkgPath)/YuriiDevClassic/SqlScripts/**" />
+		<None Remove="$(PkgPath)/YuriiDevClassic/Schemas/**" />
+		<None Remove="$(PkgPath)/YuriiDevClassic/Resources/**" />
+  </ItemGroup>
+</Project>

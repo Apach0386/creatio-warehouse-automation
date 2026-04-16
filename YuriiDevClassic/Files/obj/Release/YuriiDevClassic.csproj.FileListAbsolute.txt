@@ -1,0 +1,9 @@
+E:\Creatio\8.3.1_Studio\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\YuriiDevClassic\Files\Bin\YuriiDevClassic.dll
+E:\Creatio\8.3.1_Studio\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\YuriiDevClassic\Files\Bin\YuriiDevClassic.pdb
+E:\Creatio\8.3.1_Studio\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\YuriiDevClassic\Files\obj\Release\YuriiDevClassic.csproj.AssemblyReference.cache
+E:\Creatio\8.3.1_Studio\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\YuriiDevClassic\Files\obj\Release\YuriiDevClassic.GeneratedMSBuildEditorConfig.editorconfig
+E:\Creatio\8.3.1_Studio\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\YuriiDevClassic\Files\obj\Release\YuriiDevClassic.AssemblyInfoInputs.cache
+E:\Creatio\8.3.1_Studio\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\YuriiDevClassic\Files\obj\Release\YuriiDevClassic.AssemblyInfo.cs
+E:\Creatio\8.3.1_Studio\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\YuriiDevClassic\Files\obj\Release\YuriiDevClassic.csproj.CoreCompileInputs.cache
+E:\Creatio\8.3.1_Studio\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\YuriiDevClassic\Files\obj\Release\YuriiDevClassic.dll
+E:\Creatio\8.3.1_Studio\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\YuriiDevClassic\Files\obj\Release\YuriiDevClassic.pdb
